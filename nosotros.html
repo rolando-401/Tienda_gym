@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SharkGym</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/favicon.ico" type="image/x-icon">
+
+    <style>
+        html {
+            background-color: #212529;
+        }
+
+        .nav-item .submenu {
+            display: none;
+            position: absolute;
+            background: #212529; 
+            padding: 10px 0;
+            list-style: none;
+            border-radius: 5px;
+            min-width: 180px;
+            z-index: 1000;
+        }
+
+        .nav-item:hover .submenu {
+            display: block;
+        }
+
+        .submenu li a {
+            color: white;
+            padding: 10px 20px;
+            display: block;
+            text-decoration: none;
+        }
+
+        .submenu li a:hover {
+            background: #343a40;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-light bg-dark text-white py-3">
+        <div class="container text-center">
+            <a href="#" class="navbar-brand d-flex align-items-center justify-content-center">
+                <i class="fas fa-star fa-3x text-white me-2"></i>
+                <span class="fs-1 text-white">SharkGym</span>
+            </a>
+            <ul class="nav justify-content-center">
+
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link text-white">Inicio</a>
+                </li>
+
+                <li class="nav-item position-relative">
+                    <a href="nosotros.html" class="nav-link text-white">Productos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link text-white">Carrito</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+<section class="my-5 text-center">
+    <h2 class="mb-5">Productos más populares</h2>
+    <div class="row justify-content-center">
+
+        <!-- PRODUCTO 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="barra_de_acero.png" alt="Barras de Acero Premium" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Barras de Acero Premium</h4>
+                <h5 class="text-success fw-bold">$899 MXN</h5>
+                <p>Construidas con acero tratado para garantizar máximo agarre, resistencia y durabilidad.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="899">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="discos.jpg" alt="Discos Recubiertos Pro" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Discos Recubiertos Pro</h4>
+                <h5 class="text-success fw-bold">$1200 MXN</h5>
+                <p>Diseñados con recubrimiento de goma para proteger el suelo y mejorar la estabilidad.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="1200">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="ace.jpg" alt="Accesorios Funcionales" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Accesorios Funcionales</h4>
+                <h5 class="text-success fw-bold">$650 MXN</h5>
+                <p>Cuerdas, bandas y herramientas para mejorar movilidad, fuerza y resistencia.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="650">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="proteccion.jpg" alt="Protección Deportiva" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Protección Deportiva</h4>
+                <h5 class="text-success fw-bold">$499 MXN</h5>
+                <p>Muñequeras, guantes y soportes diseñados para prevenir lesiones en tus entrenamientos.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="499">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="ropa.jpg" alt="Ropa Técnica" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Ropa Técnica</h4>
+                <h5 class="text-success fw-bold">$799 MXN</h5>
+                <p>Prendas ligeras y transpirables creadas para acompañarte en tus sesiones más intensas.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="799">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 6 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="kit.jpg" alt="Kits de Entrenamiento en Casa" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Kits de Entrenamiento en Casa</h4>
+                <h5 class="text-success fw-bold">$1500 MXN</h5>
+                <p>Paquetes completos con lo esencial para iniciar tu gimnasio personal.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="1500">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 7 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="ajustable.jpg" alt="Pesas Ajustables" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Pesas Ajustables</h4>
+                <h5 class="text-success fw-bold">$2499 MXN</h5>
+                <p>Un solo sistema con múltiples niveles de peso para entrenar sin ocupar espacio.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="2499">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 8 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="maquina.jpg" alt="Máquinas Multifuncionales" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Máquinas Multifuncionales</h4>
+                <h5 class="text-success fw-bold">$8500 MXN</h5>
+                <p>Equipos versátiles que combinan varios ejercicios en un solo espacio.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="8500">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 9 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 text-center bg-light border rounded shadow-sm">
+                <img src="tapete.jpg" alt="Tapetes Antideslizantes" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+                <h4>Tapetes Antideslizantes</h4>
+                <h5 class="text-success fw-bold">$350 MXN</h5>
+                <p>Superficie segura y cómoda para yoga, estiramientos y ejercicios de piso.</p>
+                <button class="btn btn-dark w-100 mt-3" data-precio="350">Comprar</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 10 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="banda.jpg" alt="Banda de Resistencia Pro" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Banda de Resistencia Pro</h4>
+        <h5 class="text-success fw-bold">$299 MXN</h5>
+        <p>Ideal para entrenamiento funcional, calistenia y rutinas de movilidad.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="299">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 11 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="cuellos.png" alt="Cuello Lumbar para Peso Libre" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Cuello Lumbar para Peso Libre</h4>
+        <h5 class="text-success fw-bold">$450 MXN</h5>
+        <p>Protección acolchonada para barras y ejercicios con mayor confort.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="450">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 12 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="botella.png" alt="Botella Térmica Deportiva" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Botella Térmica Deportiva</h4>
+        <h5 class="text-success fw-bold">$280 MXN</h5>
+        <p>Acero inoxidable con aislamiento premium para mantener tu bebida fría por horas.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="280">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 13 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="proteina.png" alt="Proteína Whey Ultra" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Proteína Whey Ultra</h4>
+        <h5 class="text-success fw-bold">$899 MXN</h5>
+        <p>Suplemento premium para mejorar la recuperación y desarrollar masa muscular.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="899">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 14 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="creatina.png" alt="Creatina Monohidratada" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Creatina Monohidratada</h4>
+        <h5 class="text-success fw-bold">$450 MXN</h5>
+        <p>Aumenta tu fuerza y resistencia con uno de los suplementos más efectivos.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="450">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 15 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="pre.png" alt="Pre Entreno Explosivo" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Pre Entreno Explosivo</h4>
+        <h5 class="text-success fw-bold">$520 MXN</h5>
+        <p>Energía, enfoque y rendimiento para maximizar cada serie.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="520">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 16 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="cinturon.png" alt="Cinturón de levantamiento" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Cinturón de Levantamiento</h4>
+        <h5 class="text-success fw-bold">$699 MXN</h5>
+        <p>Soporte lumbar ideal para cargas pesadas y ejercicios de fuerza.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="699">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 17 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="mancuernas_h.png" alt="Mancuernas Hexagonales" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Mancuernas Hexagonales</h4>
+        <h5 class="text-success fw-bold">$999 MXN</h5>
+        <p>Revestidas con goma antiderrapante para mayor seguridad y durabilidad.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="999">Comprar</button>
+    </div>
+</div>
+
+<!-- PRODUCTO 18 -->
+<div class="col-md-4 mb-4">
+    <div class="p-4 text-center bg-light border rounded shadow-sm">
+        <img src="botella_2.png" alt="Botella Deportiva Pro" style="width:140px; height:140px; object-fit:contain; margin-bottom:12px;">
+        <h4>Botella Deportiva Pro</h4>
+        <h5 class="text-success fw-bold">$199 MXN</h5>
+        <p>Diseño resistente, 1 litro de capacidad y tapa antiderrames.</p>
+        <button class="btn btn-dark w-100 mt-3" data-precio="199">Comprar</button>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+<hr style="height: 4px; background-color: black; border: none;">
+
+<section class="my-5 bg-light p-4">
+    <h1 class="text-center">Confía en SharkGym: Equipos diseñados para rendir al máximo</h1>
+    <h2 class="text-center mb-3">Nuestros Valores</h2>
+
+    <div class="row text-center">
+        <div class="col-md-6 mb-2">
+            <i class="fas fa-shield-alt text-secondary fa-3x mb-1"></i>
+            <p><strong>Confianza y Resistencia</strong><br>Productos probados para soportar entrenamientos intensos.</p>
+        </div>
+
+        <div class="col-md-6 mb-2">
+            <i class="fas fa-users text-secondary fa-3x mb-1"></i>
+            <p><strong>Comunidad Fitness</strong><br>Crecemos junto a atletas, entrenadores y usuarios reales.</p>
+        </div>
+
+        <div class="col-md-6 mb-2">
+            <i class="fas fa-bolt text-secondary fa-3x mb-1"></i>
+            <p><strong>Innovación</strong><br>Tecnología y diseño para mejorar tu rendimiento.</p>
+        </div>
+
+        <div class="col-md-6 mb-2">
+            <i class="fas fa-trophy text-secondary fa-3x mb-1"></i>
+            <p><strong>Alto Desempeño</strong><br>Calidad profesional para alcanzar tus metas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-4 text-center">
+            <h1>Fundador</h1>
+            <i class="fas fa-user-circle fa-4x text-secondary mb-3"></i>
+            <h5>Rolando Diaz Hernandez</h5>
+            <p>Director General de SharkGym</p>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-secondary text-white text-center py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h5>Navegación</h5>
+                <ul class="list-unstyled">
+                    <li><a class="text-white" href="index.html">Inicio</a></li>
+                    <li><a class="text-white" href="nosotros.html">Productos</a></li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h5>Síguenos</h5>
+                <a class="text-white mx-2" href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a class="text-white mx-2" href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                <a class="text-white mx-2" href="#"><i class="fab fa-instagram fa-2x"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="bg-dark text-white text-center py-2">
+    <div class="container">
+        <p>Dirección: Calle Ejemplo #123, Ciudad, País</p>
+        <p>Teléfono: +52 55 1234 5678</p>
+        <p>Correo: contacto@ejemplo.com</p>
+    </div>
+</div>
+
+<!-- ============================
+     MODAL DE CONFIRMACIÓN
+=============================== -->
+<div class="modal fade" id="confirmModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Confirmación</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-text">¿Estás seguro de comprar este producto?</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+
+        <form id="purchase-form" action="comprar.php" method="POST">
+            <input type="hidden" name="producto" id="productoInput">
+            <input type="hidden" name="precio" id="precioInput">
+            <button type="submit" class="btn btn-dark">Sí, comprar</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// ACTIVAR MODAL AL DAR CLICK EN COMPRAR
+document.querySelectorAll(".btn.btn-dark.w-100").forEach(boton => {
+
+    boton.addEventListener("click", () => {
+        let card = boton.parentElement;
+        let producto = card.querySelector("h4").innerText;
+        let precio = boton.getAttribute("data-precio");
+
+        document.getElementById("modal-text").innerText =
+            "¿Estás seguro de comprar: " + producto + " por $" + precio + " MXN?";
+
+        document.getElementById("productoInput").value = producto;
+        document.getElementById("precioInput").value = precio;
+
+        let modal = new bootstrap.Modal(document.getElementById('confirmModal'));
+        modal.show();
+    });
+
+});
+</script>
+
+</body>
+</html>
